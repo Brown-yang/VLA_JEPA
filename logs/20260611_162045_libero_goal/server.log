@@ -1,0 +1,10 @@
+/opt/miniconda/envs/VLA_JEPA/lib/python3.10/site-packages/timm/models/layers/__init__.py:49: FutureWarning: Importing from timm.models.layers is deprecated, please import via timm.layers
+  warnings.warn(f"Importing from {__name__} is deprecated, please import via timm.layers", FutureWarning)
+INFO:starVLA.model.framework.share_tools:[*] Loading from local checkpoint path `/data/VLA-JEPA/VLA-JEPA-main/checkpoints/libero_goal_ft_from_cotrain_a100/checkpoints/steps_10000_pytorch_model.pt`
+INFO:starVLA.model.framework.VLA_JEPA:[*] Model embedding size: 151936 ;tokenizer.vocab_size: 151698
+INFO:root:Creating server (host: ctr-cshzjccp, ip: 10.233.90.69)
+INFO:root:server running ...
+INFO:websockets.server:server listening on 0.0.0.0:15083
+INFO:websockets.server:connection open
+INFO:root:Connection from ('127.0.0.1', 57344) opened
+INFO:root:Connection from ('127.0.0.1', 57344) closed

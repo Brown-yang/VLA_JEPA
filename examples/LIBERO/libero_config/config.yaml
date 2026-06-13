@@ -1,0 +1,5 @@
+assets: /data/third_party/LIBERO/libero/libero/assets
+bddl_files: /data/third_party/LIBERO/libero/libero/bddl_files
+benchmark_root: /data/third_party/LIBERO/libero/libero
+datasets: /data/LIBERO
+init_states: /data/third_party/LIBERO/libero/libero/init_files

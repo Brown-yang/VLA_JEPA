@@ -1,0 +1,103 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+06/11 [16:31:51] INFO     | >> Arguments: {                                                                 eval_libero.py:76
+                              "host": "127.0.0.1",                                                                           
+                              "port": 15083,                                                                                 
+                              "task_suite_name": "libero_goal",                                                              
+                              "num_steps_wait": 10,                                                                          
+                              "num_trials_per_task": 50,                                                                     
+                              "category_value": "Background Textures",                                                       
+                              "video_out_path":                                                                              
+                          "results/libero_goal/libero_goal_ft_from_cotrain_a100_steps_10000_20260611_163130                  
+                          ",                                                                                                 
+                              "seed": 7,                                                                                     
+                              "pretrained_path":                                                                             
+                          "/data/VLA-JEPA/VLA-JEPA-main/checkpoints/libero_goal_ft_from_cotrain_a100/checkp                  
+                          oints/steps_10000_pytorch_model.pt",                                                               
+                              "post_process_action": true,                                                                   
+                              "with_state": "true",                                                                          
+                              "job_name": "test"                                                                             
+                          }                                                                                                  
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+                 INFO     | >> Task suite: libero_goal                                                      eval_libero.py:88
+                 INFO     | >> Waiting for server at ws://127.0.0.1:15083...                    websocket_policy_client.py:34
+*** policy_setup: franka, unnorm_key: None ***
+                 INFO     | >> [*] Loading from local checkpoint path                                            tools.py:169
+                          `/data/VLA-JEPA/VLA-JEPA-main/checkpoints/libero_goal_ft_from_cotrain_a100/checkpoints             
+                          /steps_10000_pytorch_model.pt`                                                                     
+                 INFO     | >> [*] Loading from local checkpoint path                                            tools.py:169
+                          `/data/VLA-JEPA/VLA-JEPA-main/checkpoints/libero_goal_ft_from_cotrain_a100/checkpoints             
+                          /steps_10000_pytorch_model.pt`                                                                     
+  0%|          | 0/10 [00:00<?, ?it/s]Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /root/.cache/libero/assets
+
+  0%|          | 0/50 [00:00<?, ?it/s][A06/11 [16:31:53] INFO     | >>                                                                             eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                        
+06/11 [16:31:54] INFO     | >> Starting episode 1...                                                       eval_libero.py:145
+06/11 [16:32:14] INFO     | >> Success: True                                                   eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 1                                  eval_libero.py:254
+                 INFO     | >> # successes: 1 (100.0%)                                         eval_libero.py:255
+
+  2%|▏         | 1/50 [00:21<17:46, 21.77s/it][A                 INFO     | >>                                                                 eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                            
+06/11 [16:32:16] INFO     | >> Starting episode 2...                                           eval_libero.py:145
+06/11 [16:32:34] INFO     | >> Success: True                                                   eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 2                                  eval_libero.py:254
+                 INFO     | >> # successes: 2 (100.0%)                                         eval_libero.py:255
+
+  4%|▍         | 2/50 [00:41<16:35, 20.73s/it][A                 INFO     | >>                                                                 eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                            
+06/11 [16:32:36] INFO     | >> Starting episode 3...                                           eval_libero.py:145
+06/11 [16:33:12] INFO     | >> Success: True                                                   eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 3                                  eval_libero.py:254
+                 INFO     | >> # successes: 3 (100.0%)                                         eval_libero.py:255
+
+  6%|▌         | 3/50 [01:19<22:20, 28.51s/it][A                 INFO     | >>                                                                 eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                            
+06/11 [16:33:14] INFO     | >> Starting episode 4...                                           eval_libero.py:145
+06/11 [16:33:55] INFO     | >> Success: False                                                  eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 4                                  eval_libero.py:254
+                 INFO     | >> # successes: 3 (75.0%)                                          eval_libero.py:255
+
+  8%|▊         | 4/50 [02:02<26:20, 34.35s/it][A                 INFO     | >>                                                                 eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                            
+06/11 [16:33:57] INFO     | >> Starting episode 5...                                           eval_libero.py:145
+  8%|▊         | 4/50 [02:09<24:46, 32.31s/it]
+  0%|          | 0/10 [02:10<?, ?it/s]
+Traceback (most recent call last):
+  File "/data/VLA-JEPA/VLA-JEPA-main/./examples/LIBERO/eval_libero.py", line 323, in <module>
+    tyro.cli(eval_libero)
+  File "/opt/miniconda/envs/VLA_JEPA/lib/python3.10/site-packages/tyro/_cli.py", line 282, in cli
+    out = run_with_args_from_cli()
+  File "/data/VLA-JEPA/VLA-JEPA-main/./examples/LIBERO/eval_libero.py", line 227, in eval_libero
+    obs, reward, done, info = env.step(delta_action.tolist())
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/libero/libero/envs/env_wrapper.py", line 88, in step
+    return self.env.step(action)
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/libero/libero/envs/bddl_base_domain.py", line 808, in step
+    obs, reward, done, info = super().step(action)
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/environments/base.py", line 392, in step
+    self._update_observables()
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/environments/base.py", line 321, in _update_observables
+    observable.update(timestep=self.model_timestep, obs_cache=self._obs_cache, force=force)
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/utils/observables.py", line 234, in update
+    obs = np.array(self._filter(self._corrupter(self._sensor(obs_cache))))
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/environments/robot_env.py", line 404, in camera_rgb
+    img = self.sim.render(
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/utils/binding_utils.py", line 1128, in render
+    self._render_context_offscreen.render(
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/utils/binding_utils.py", line 158, in render
+    mujoco.mjr_render(viewport=viewport, scn=self.scn, con=self.con)
+KeyboardInterrupt
+Exception ignored in: <function MjRenderContext.__del__ at 0x7f18e5d5dab0>
+Traceback (most recent call last):
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/utils/binding_utils.py", line 199, in __del__
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/renderers/context/egl_context.py", line 150, in free
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/OpenGL/error.py", line 230, in glCheckError
+OpenGL.raw.EGL._errors.EGLError: <exception str() failed>
+Exception ignored in: <function EGLGLContext.__del__ at 0x7f18e5d5d900>
+Traceback (most recent call last):
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/renderers/context/egl_context.py", line 155, in __del__
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/renderers/context/egl_context.py", line 150, in free
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/OpenGL/error.py", line 230, in glCheckError
+OpenGL.raw.EGL._errors.EGLError: <exception str() failed>

@@ -1,0 +1,606 @@
+[robosuite WARNING] No private macro file found! (__init__.py:7)
+[robosuite WARNING] It is recommended to use a private macro file (__init__.py:8)
+[robosuite WARNING] To setup, run: python /opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/scripts/setup_macros.py (__init__.py:9)
+06/08 [15:24:28] INFO     | >> Arguments: {                                                                              eval_libero.py:76
+                              "host": "127.0.0.1",                                                                                        
+                              "port": 15084,                                                                                              
+                              "task_suite_name": "libero_goal",                                                                           
+                              "num_steps_wait": 10,                                                                                       
+                              "num_trials_per_task": 1,                                                                                   
+                              "category_value": "Background Textures",                                                                    
+                              "video_out_path": "results/libero_goal/libero_goal_ft_a100_final_model_pytorch_model.pt",                   
+                              "seed": 7,                                                                                                  
+                              "pretrained_path":                                                                                          
+                          "/data/VLA-JEPA/VLA-JEPA-main/checkpoints/libero_goal_ft_a100/final_model/pytorch_model.pt",                    
+                              "post_process_action": true,                                                                                
+                              "with_state": "true",                                                                                       
+                              "job_name": "test"                                                                                          
+                          }                                                                                                               
+[info] using task orders [0, 1, 2, 3, 4, 5, 6, 7, 8, 9]
+                 INFO     | >> Task suite: libero_goal                                                                   eval_libero.py:88
+                 INFO     | >> Waiting for server at ws://127.0.0.1:15084...                                 websocket_policy_client.py:34
+*** policy_setup: franka, unnorm_key: None ***
+                 INFO     | >> [*] Loading from local checkpoint path                                                         tools.py:169
+                          `/data/VLA-JEPA/VLA-JEPA-main/checkpoints/libero_goal_ft_a100/final_model/pytorch_model.pt`                     
+                 INFO     | >> [*] Loading from local checkpoint path                                                         tools.py:169
+                          `/data/VLA-JEPA/VLA-JEPA-main/checkpoints/libero_goal_ft_a100/final_model/pytorch_model.pt`                     
+  0%|                                                                                                             | 0/10 [00:00<?, ?it/s]Local assets not found. Downloading from HuggingFace Hub...
+Assets already downloaded at /root/.cache/libero/assets
+
+  0%|                                                                                                              | 0/1 [00:00<?, ?it/s][A06/08 [15:24:29] INFO     | >>                                                                                          eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                                     
+06/08 [15:24:31] INFO     | >> Starting episode 1...                                                                    eval_libero.py:145
+06/08 [15:24:55] INFO     | >> Success: True                                                                            eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 1                                                           eval_libero.py:254
+                 INFO     | >> # successes: 1 (100.0%)                                                                  eval_libero.py:255
+
+100%|██████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:25<00:00, 25.86s/it][A100%|██████████████████████████████████████████████████████████████████████████████████████████████████████| 1/1 [00:25<00:00, 25.86s/it]
+                 INFO     | >> Current task success rate: 1.0                                                           eval_libero.py:260
+                 INFO     | >> Current total success rate: 1.0                                                          eval_libero.py:263
+ 10%|██████████                                                                                           | 1/10 [00:27<04:08, 27.62s/it]
+  0%|                                       06/08 [15:25:15] INFO     | >> Success: True                                                                     eval_libero.py:253
+06/08 [15:25:16] INFO     | >> # episodes completed so far: 3                                                    eval_libero.py:254
+                 INFO     | >> # successes: 3 (100.0%)                                                           eval_libero.py:255
+
+  6%|▌         | 3/50 [01:14<18:53, 24.13s/it][A                 INFO     | >>                                  06/08 [15:25:18] INFO     | >> Success: True                                                                            eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 2                                                           eval_libero.py:254
+                 INFO     | >> # successes: 2 (100.0%)06/08 [15:25:35] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 4                                                    eval_libero.py:254
+                 INFO     | >> # successes: 4 (100.0%)                                                           eval_libero.py:255
+
+  8%|▊         | 4/50 [01:34<17:06, 22.31s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:25:37] INFO     | >> Starting episode 5...                                                             eval_libero.py:145
+06/08 [15:25:54] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 5                                                    eval_libero.py:254
+                 INFO     | >> # successes: 5 (100.0%)                                                           eval_libero.py:255
+
+ 10%|█         | 5/50 [01:53<15:45, 21.01s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:25:55] INFO     | >> Starting episode 6...                                                             eval_libero.py:145
+06/08 [15:26:16] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 6                                                    eval_libero.py:254
+                 INFO     | >> # successes: 6 (100.0%)                                                           eval_libero.py:255
+
+ 12%|█▏        | 6/50 [02:15<15:40, 21.38s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:26:17] INFO     | >> Starting episode 7...                                                             eval_libero.py:145
+06/08 [15:26:38] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 7                                                    eval_libero.py:254
+                 INFO     | >> # successes: 7 (100.0%)                                                           eval_libero.py:255
+
+ 14%|█▍        | 7/50 [02:37<15:29, 21.62s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:26:39] INFO     | >> Starting episode 8...                                                             eval_libero.py:145
+06/08 [15:26:59] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 8                                                    eval_libero.py:254
+                 INFO     | >> # successes: 8 (100.0%)                                                           eval_libero.py:255
+
+ 16%|█▌        | 8/50 [02:58<14:56, 21.34s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:27:00] INFO     | >> Starting episode 9...                                                             eval_libero.py:145
+06/08 [15:27:18] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 9                                                    eval_libero.py:254
+                 INFO     | >> # successes: 9 (100.0%)                                                           eval_libero.py:255
+
+ 18%|█▊        | 9/50 [03:17<14:07, 20.66s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:27:19] INFO     | >> Starting episode 10...                                                            eval_libero.py:145
+06/08 [15:27:37] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 10                                                   eval_libero.py:254
+                 INFO     | >> # successes: 10 (100.0%)                                                          eval_libero.py:255
+
+ 20%|██        | 10/50 [03:36<13:31, 20.29s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:27:39] INFO     | >> Starting episode 11...                                                            eval_libero.py:145
+06/08 [15:27:57] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 11                                                   eval_libero.py:254
+                 INFO     | >> # successes: 11 (100.0%)                                                          eval_libero.py:255
+
+ 22%|██▏       | 11/50 [03:56<13:05, 20.15s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:27:59] INFO     | >> Starting episode 12...                                                            eval_libero.py:145
+06/08 [15:28:18] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 12                                                   eval_libero.py:254
+                 INFO     | >> # successes: 12 (100.0%)                                                          eval_libero.py:255
+
+ 24%|██▍       | 12/50 [04:17<12:52, 20.33s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:28:19] INFO     | >> Starting episode 13...                                                            eval_libero.py:145
+06/08 [15:28:38] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 13                                                   eval_libero.py:254
+                 INFO     | >> # successes: 13 (100.0%)                                                          eval_libero.py:255
+
+ 26%|██▌       | 13/50 [04:37<12:26, 20.18s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:28:39] INFO     | >> Starting episode 14...                                                            eval_libero.py:145
+06/08 [15:28:57] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 14                                                   eval_libero.py:254
+                 INFO     | >> # successes: 14 (100.0%)                                                          eval_libero.py:255
+
+ 28%|██▊       | 14/50 [04:56<11:59, 19.99s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:28:59] INFO     | >> Starting episode 15...                                                            eval_libero.py:145
+06/08 [15:29:29] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 15                                                   eval_libero.py:254
+                 INFO     | >> # successes: 15 (100.0%)                                                          eval_libero.py:255
+
+ 30%|███       | 15/50 [05:28<13:41, 23.46s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:29:30] INFO     | >> Starting episode 16...                                                            eval_libero.py:145
+06/08 [15:29:49] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 16                                                   eval_libero.py:254
+                 INFO     | >> # successes: 16 (100.0%)                                                          eval_libero.py:255
+
+ 32%|███▏      | 16/50 [05:48<12:43, 22.45s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:29:50] INFO     | >> Starting episode 17...                                                            eval_libero.py:145
+06/08 [15:30:09] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 17                                                   eval_libero.py:254
+                 INFO     | >> # successes: 17 (100.0%)                                                          eval_libero.py:255
+
+ 34%|███▍      | 17/50 [06:08<11:57, 21.75s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:30:10] INFO     | >> Starting episode 18...                                                            eval_libero.py:145
+06/08 [15:30:31] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 18                                                   eval_libero.py:254
+                 INFO     | >> # successes: 18 (100.0%)                                                          eval_libero.py:255
+
+ 36%|███▌      | 18/50 [06:30<11:42, 21.95s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:30:33] INFO     | >> Starting episode 19...                                                            eval_libero.py:145
+06/08 [15:30:51] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 19                                                   eval_libero.py:254
+                 INFO     | >> # successes: 19 (100.0%)                                                          eval_libero.py:255
+
+ 38%|███▊      | 19/50 [06:50<10:56, 21.18s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:30:52] INFO     | >> Starting episode 20...                                                            eval_libero.py:145
+06/08 [15:31:09] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 20                                                   eval_libero.py:254
+                 INFO     | >> # successes: 20 (100.0%)                                                          eval_libero.py:255
+
+ 40%|████      | 20/50 [07:08<10:07, 20.25s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:31:10] INFO     | >> Starting episode 21...                                                            eval_libero.py:145
+06/08 [15:31:28] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 21                                                   eval_libero.py:254
+                 INFO     | >> # successes: 21 (100.0%)                                                          eval_libero.py:255
+
+ 42%|████▏     | 21/50 [07:27<09:39, 19.98s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:31:30] INFO     | >> Starting episode 22...                                                            eval_libero.py:145
+06/08 [15:31:49] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 22                                                   eval_libero.py:254
+                 INFO     | >> # successes: 22 (100.0%)                                                          eval_libero.py:255
+
+ 44%|████▍     | 22/50 [07:48<09:29, 20.36s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:31:51] INFO     | >> Starting episode 23...                                                            eval_libero.py:145
+06/08 [15:32:33] INFO     | >> Success: False                                                                    eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 23                                                   eval_libero.py:254
+                 INFO     | >> # successes: 22 (95.7%)                                                           eval_libero.py:255
+
+ 46%|████▌     | 23/50 [08:31<12:13, 27.17s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:32:34] INFO     | >> Starting episode 24...                                                            eval_libero.py:145
+06/08 [15:32:52] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 24                                                   eval_libero.py:254
+                 INFO     | >> # successes: 23 (95.8%)                                                           eval_libero.py:255
+
+ 48%|████▊     | 24/50 [08:51<10:48, 24.93s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:32:54] INFO     | >> Starting episode 25...                                                            eval_libero.py:145
+06/08 [15:33:11] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 25                                                   eval_libero.py:254
+                 INFO     | >> # successes: 24 (96.0%)                                                           eval_libero.py:255
+
+ 50%|█████     | 25/50 [09:10<09:39, 23.20s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:33:13] INFO     | >> Starting episode 26...                                                            eval_libero.py:145
+06/08 [15:33:31] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 26                                                   eval_libero.py:254
+                 INFO     | >> # successes: 25 (96.2%)                                                           eval_libero.py:255
+
+ 52%|█████▏    | 26/50 [09:30<08:51, 22.16s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:33:33] INFO     | >> Starting episode 27...                                                            eval_libero.py:145
+06/08 [15:33:51] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 27                                                   eval_libero.py:254
+                 INFO     | >> # successes: 26 (96.3%)                                                           eval_libero.py:255
+
+ 54%|█████▍    | 27/50 [09:50<08:16, 21.60s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:33:53] INFO     | >> Starting episode 28...                                                            eval_libero.py:145
+06/08 [15:34:23] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 28                                                   eval_libero.py:254
+                 INFO     | >> # successes: 27 (96.4%)                                                           eval_libero.py:255
+
+ 56%|█████▌    | 28/50 [10:22<09:01, 24.64s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:34:25] INFO     | >> Starting episode 29...                                                            eval_libero.py:145
+06/08 [15:34:45] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 29                                                   eval_libero.py:254
+                 INFO     | >> # successes: 28 (96.6%)                                                           eval_libero.py:255
+
+ 58%|█████▊    | 29/50 [10:44<08:20, 23.85s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:34:47] INFO     | >> Starting episode 30...                                                            eval_libero.py:145
+06/08 [15:35:05] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 30                                                   eval_libero.py:254
+                 INFO     | >> # successes: 29 (96.7%)                                                           eval_libero.py:255
+
+ 60%|██████    | 30/50 [11:04<07:32, 22.61s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:35:06] INFO     | >> Starting episode 31...                                                            eval_libero.py:145
+06/08 [15:35:26] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 31                                                   eval_libero.py:254
+                 INFO     | >> # successes: 30 (96.8%)                                                           eval_libero.py:255
+
+ 62%|██████▏   | 31/50 [11:25<07:00, 22.13s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:35:27] INFO     | >> Starting episode 32...                                                            eval_libero.py:145
+06/08 [15:35:46] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 32                                                   eval_libero.py:254
+                 INFO     | >> # successes: 31 (96.9%)                                                           eval_libero.py:255
+
+ 64%|██████▍   | 32/50 [11:45<06:29, 21.62s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:35:48] INFO     | >> Starting episode 33...                                                            eval_libero.py:145
+06/08 [15:36:07] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 33                                                   eval_libero.py:254
+                 INFO     | >> # successes: 32 (97.0%)                                                           eval_libero.py:255
+
+ 66%|██████▌   | 33/50 [12:06<06:02, 21.33s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:36:09] INFO     | >> Starting episode 34...                                                            eval_libero.py:145
+06/08 [15:36:28] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 34                                                   eval_libero.py:254
+                 INFO     | >> # successes: 33 (97.1%)                                                           eval_libero.py:255
+
+ 68%|██████▊   | 34/50 [12:27<05:39, 21.19s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:36:29] INFO     | >> Starting episode 35...                                                            eval_libero.py:145
+06/08 [15:36:47] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 35                                                   eval_libero.py:254
+                 INFO     | >> # successes: 34 (97.1%)                                                           eval_libero.py:255
+
+ 70%|███████   | 35/50 [12:46<05:08, 20.59s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:36:49] INFO     | >> Starting episode 36...                                                            eval_libero.py:145
+06/08 [15:37:06] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 36                                                   eval_libero.py:254
+                 INFO     | >> # successes: 35 (97.2%)                                                           eval_libero.py:255
+
+ 72%|███████▏  | 36/50 [13:05<04:43, 20.23s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:37:08] INFO     | >> Starting episode 37...                                                            eval_libero.py:145
+06/08 [15:37:27] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 37                                                   eval_libero.py:254
+                 INFO     | >> # successes: 36 (97.3%)                                                           eval_libero.py:255
+
+ 74%|███████▍  | 37/50 [13:26<04:26, 20.47s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:37:29] INFO     | >> Starting episode 38...                                                            eval_libero.py:145
+06/08 [15:37:47] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 38                                                   eval_libero.py:254
+                 INFO     | >> # successes: 37 (97.4%)                                                           eval_libero.py:255
+
+ 76%|███████▌  | 38/50 [13:46<04:03, 20.27s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:37:49] INFO     | >> Starting episode 39...                                                            eval_libero.py:145
+06/08 [15:38:08] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 39                                                   eval_libero.py:254
+                 INFO     | >> # successes: 38 (97.4%)                                                           eval_libero.py:255
+
+ 78%|███████▊  | 39/50 [14:07<03:43, 20.32s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:38:09] INFO     | >> Starting episode 40...                                                            eval_libero.py:145
+06/08 [15:38:28] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 40                                                   eval_libero.py:254
+                 INFO     | >> # successes: 39 (97.5%)                                                           eval_libero.py:255
+
+ 80%|████████  | 40/50 [14:27<03:22, 20.22s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:38:29] INFO     | >> Starting episode 41...                                                            eval_libero.py:145
+06/08 [15:38:52] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 41                                                   eval_libero.py:254
+                 INFO     | >> # successes: 40 (97.6%)                                                           eval_libero.py:255
+
+ 82%|████████▏ | 41/50 [14:51<03:13, 21.46s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:38:54] INFO     | >> Starting episode 42...                                                            eval_libero.py:145
+06/08 [15:39:14] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 42                                                   eval_libero.py:254
+                 INFO     | >> # successes: 41 (97.6%)                                                           eval_libero.py:255
+
+ 84%|████████▍ | 42/50 [15:13<02:53, 21.64s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:39:16] INFO     | >> Starting episode 43...                                                            eval_libero.py:145
+06/08 [15:39:33] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 43                                                   eval_libero.py:254
+                 INFO     | >> # successes: 42 (97.7%)                                                           eval_libero.py:255
+
+ 86%|████████▌ | 43/50 [15:32<02:26, 20.92s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:39:35] INFO     | >> Starting episode 44...                                                            eval_libero.py:145
+06/08 [15:39:55] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 44                                                   eval_libero.py:254
+                 INFO     | >> # successes: 43 (97.7%)                                                           eval_libero.py:255
+
+ 88%|████████▊ | 44/50 [15:54<02:06, 21.16s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:39:57] INFO     | >> Starting episode 45...                                                            eval_libero.py:145
+06/08 [15:40:15] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 45                                                   eval_libero.py:254
+                 INFO     | >> # successes: 44 (97.8%)                                                           eval_libero.py:255
+
+ 90%|█████████ | 45/50 [16:14<01:44, 20.89s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:40:17] INFO     | >> Starting episode 46...                                                            eval_libero.py:145
+06/08 [15:40:40] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 46                                                   eval_libero.py:254
+                 INFO     | >> # successes: 45 (97.8%)                                                           eval_libero.py:255
+
+ 92%|█████████▏| 46/50 [16:38<01:27, 21.90s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:40:41] INFO     | >> Starting episode 47...                                                            eval_libero.py:145
+06/08 [15:41:00] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 47                                                   eval_libero.py:254
+                 INFO     | >> # successes: 46 (97.9%)                                                           eval_libero.py:255
+
+ 94%|█████████▍| 47/50 [16:59<01:04, 21.60s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:41:02] INFO     | >> Starting episode 48...                                                            eval_libero.py:145
+06/08 [15:41:28] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 48                                                   eval_libero.py:254
+                 INFO     | >> # successes: 47 (97.9%)                                                           eval_libero.py:255
+
+ 96%|█████████▌| 48/50 [17:26<00:46, 23.26s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:41:29] INFO     | >> Starting episode 49...                                                            eval_libero.py:145
+06/08 [15:41:48] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 49                                                   eval_libero.py:254
+                 INFO     | >> # successes: 48 (98.0%)                                                           eval_libero.py:255
+
+ 98%|█████████▊| 49/50 [17:47<00:22, 22.33s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: open the middle drawer of the cabinet                                                              
+06/08 [15:41:49] INFO     | >> Starting episode 50...                                                            eval_libero.py:145
+06/08 [15:42:08] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 50                                                   eval_libero.py:254
+                 INFO     | >> # successes: 49 (98.0%)                                                           eval_libero.py:255
+
+100%|██████████| 50/50 [18:06<00:00, 21.56s/it][A100%|██████████| 50/50 [18:06<00:00, 21.74s/it]
+                 INFO     | >> Current task success rate: 0.98                                                   eval_libero.py:260
+                 INFO     | >> Current total success rate: 0.98                                                  eval_libero.py:263
+ 10%|█         | 1/10 [18:11<2:43:43, 1091.49s/it]
+  0%|          | 0/50 [00:00<?, ?it/s][A06/08 [15:42:09] INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:42:10] INFO     | >> Starting episode 1...                                                             eval_libero.py:145
+06/08 [15:42:26] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 51                                                   eval_libero.py:254
+                 INFO     | >> # successes: 50 (98.0%)                                                           eval_libero.py:255
+
+  2%|▏         | 1/50 [00:17<13:58, 17.12s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:42:27] INFO     | >> Starting episode 2...                                                             eval_libero.py:145
+06/08 [15:42:43] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 52                                                   eval_libero.py:254
+                 INFO     | >> # successes: 51 (98.1%)                                                           eval_libero.py:255
+
+  4%|▍         | 2/50 [00:34<13:37, 17.02s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:42:44] INFO     | >> Starting episode 3...                                                             eval_libero.py:145
+06/08 [15:43:01] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 53                                                   eval_libero.py:254
+                 INFO     | >> # successes: 52 (98.1%)                                                           eval_libero.py:255
+
+  6%|▌         | 3/50 [00:52<13:41, 17.47s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:43:02] INFO     | >> Starting episode 4...                                                             eval_libero.py:145
+06/08 [15:43:18] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 54                                                   eval_libero.py:254
+                 INFO     | >> # successes: 53 (98.1%)                                                           eval_libero.py:255
+
+  8%|▊         | 4/50 [01:09<13:20, 17.41s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:43:19] INFO     | >> Starting episode 5...                                                             eval_libero.py:145
+06/08 [15:43:35] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 55                                                   eval_libero.py:254
+                 INFO     | >> # successes: 54 (98.2%)                                                           eval_libero.py:255
+
+ 10%|█         | 5/50 [01:26<12:57, 17.27s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:43:36] INFO     | >> Starting episode 6...                                                             eval_libero.py:145
+06/08 [15:43:51] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 56                                                   eval_libero.py:254
+                 INFO     | >> # successes: 55 (98.2%)                                                           eval_libero.py:255
+
+ 12%|█▏        | 6/50 [01:42<12:19, 16.81s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:43:52] INFO     | >> Starting episode 7...                                                             eval_libero.py:145
+06/08 [15:44:08] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 57                                                   eval_libero.py:254
+                 INFO     | >> # successes: 56 (98.2%)                                                           eval_libero.py:255
+
+ 14%|█▍        | 7/50 [01:59<12:09, 16.97s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:44:10] INFO     | >> Starting episode 8...                                                             eval_libero.py:145
+06/08 [15:44:26] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 58                                                   eval_libero.py:254
+                 INFO     | >> # successes: 57 (98.3%)                                                           eval_libero.py:255
+
+ 16%|█▌        | 8/50 [02:17<11:59, 17.12s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:44:27] INFO     | >> Starting episode 9...                                                             eval_libero.py:145
+06/08 [15:44:43] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 59                                                   eval_libero.py:254
+                 INFO     | >> # successes: 58 (98.3%)                                                           eval_libero.py:255
+
+ 18%|█▊        | 9/50 [02:34<11:48, 17.27s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:44:45] INFO     | >> Starting episode 10...                                                            eval_libero.py:145
+06/08 [15:45:01] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 60                                                   eval_libero.py:254
+                 INFO     | >> # successes: 59 (98.3%)                                                           eval_libero.py:255
+
+ 20%|██        | 10/50 [02:52<11:34, 17.37s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:45:02] INFO     | >> Starting episode 11...                                                            eval_libero.py:145
+06/08 [15:45:17] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 61                                                   eval_libero.py:254
+                 INFO     | >> # successes: 60 (98.4%)                                                           eval_libero.py:255
+
+ 22%|██▏       | 11/50 [03:08<11:03, 17.01s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:45:19] INFO     | >> Starting episode 12...                                                            eval_libero.py:145
+06/08 [15:45:34] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 62                                                   eval_libero.py:254
+                 INFO     | >> # successes: 61 (98.4%)                                                           eval_libero.py:255
+
+ 24%|██▍       | 12/50 [03:25<10:50, 17.12s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:45:36] INFO     | >> Starting episode 13...                                                            eval_libero.py:145
+06/08 [15:45:51] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 63                                                   eval_libero.py:254
+                 INFO     | >> # successes: 62 (98.4%)                                                           eval_libero.py:255
+
+ 26%|██▌       | 13/50 [03:42<10:27, 16.95s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:45:52] INFO     | >> Starting episode 14...                                                            eval_libero.py:145
+06/08 [15:46:08] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 64                                                   eval_libero.py:254
+                 INFO     | >> # successes: 63 (98.4%)                                                           eval_libero.py:255
+
+ 28%|██▊       | 14/50 [03:59<10:10, 16.97s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:46:09] INFO     | >> Starting episode 15...                                                            eval_libero.py:145
+06/08 [15:46:25] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 65                                                   eval_libero.py:254
+                 INFO     | >> # successes: 64 (98.5%)                                                           eval_libero.py:255
+
+ 30%|███       | 15/50 [04:16<09:56, 17.04s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:46:27] INFO     | >> Starting episode 16...                                                            eval_libero.py:145
+06/08 [15:46:43] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 66                                                   eval_libero.py:254
+                 INFO     | >> # successes: 65 (98.5%)                                                           eval_libero.py:255
+
+ 32%|███▏      | 16/50 [04:34<09:47, 17.28s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:46:45] INFO     | >> Starting episode 17...                                                            eval_libero.py:145
+06/08 [15:47:01] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 67                                                   eval_libero.py:254
+                 INFO     | >> # successes: 66 (98.5%)                                                           eval_libero.py:255
+
+ 34%|███▍      | 17/50 [04:52<09:34, 17.40s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:47:02] INFO     | >> Starting episode 18...                                                            eval_libero.py:145
+06/08 [15:47:19] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 68                                                   eval_libero.py:254
+                 INFO     | >> # successes: 67 (98.5%)                                                           eval_libero.py:255
+
+ 36%|███▌      | 18/50 [05:10<09:23, 17.60s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:47:20] INFO     | >> Starting episode 19...                                                            eval_libero.py:145
+06/08 [15:47:36] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 69                                                   eval_libero.py:254
+                 INFO     | >> # successes: 68 (98.6%)                                                           eval_libero.py:255
+
+ 38%|███▊      | 19/50 [05:27<09:06, 17.62s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:47:38] INFO     | >> Starting episode 20...                                                            eval_libero.py:145
+06/08 [15:47:53] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 70                                                   eval_libero.py:254
+                 INFO     | >> # successes: 69 (98.6%)                                                           eval_libero.py:255
+
+ 40%|████      | 20/50 [05:44<08:35, 17.19s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:47:54] INFO     | >> Starting episode 21...                                                            eval_libero.py:145
+06/08 [15:48:09] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 71                                                   eval_libero.py:254
+                 INFO     | >> # successes: 70 (98.6%)                                                           eval_libero.py:255
+
+ 42%|████▏     | 21/50 [06:00<08:11, 16.95s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:48:11] INFO     | >> Starting episode 22...                                                            eval_libero.py:145
+06/08 [15:48:26] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 72                                                   eval_libero.py:254
+                 INFO     | >> # successes: 71 (98.6%)                                                           eval_libero.py:255
+
+ 44%|████▍     | 22/50 [06:17<07:53, 16.90s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:48:27] INFO     | >> Starting episode 23...                                                            eval_libero.py:145
+06/08 [15:48:48] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 73                                                   eval_libero.py:254
+                 INFO     | >> # successes: 72 (98.6%)                                                           eval_libero.py:255
+
+ 46%|████▌     | 23/50 [06:39<08:20, 18.54s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:48:50] INFO     | >> Starting episode 24...                                                            eval_libero.py:145
+06/08 [15:49:06] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 74                                                   eval_libero.py:254
+                 INFO     | >> # successes: 73 (98.6%)                                                           eval_libero.py:255
+
+ 48%|████▊     | 24/50 [06:57<07:56, 18.31s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:49:07] INFO     | >> Starting episode 25...                                                            eval_libero.py:145
+06/08 [15:49:23] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 75                                                   eval_libero.py:254
+                 INFO     | >> # successes: 74 (98.7%)                                                           eval_libero.py:255
+
+ 50%|█████     | 25/50 [07:14<07:31, 18.06s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:49:25] INFO     | >> Starting episode 26...                                                            eval_libero.py:145
+06/08 [15:49:41] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 76                                                   eval_libero.py:254
+                 INFO     | >> # successes: 75 (98.7%)                                                           eval_libero.py:255
+
+ 52%|█████▏    | 26/50 [07:31<07:06, 17.78s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:49:42] INFO     | >> Starting episode 27...                                                            eval_libero.py:145
+06/08 [15:49:57] INFO     | >> Success: True                                                                     eval_libero.py:253
+                 INFO     | >> # episodes completed so far: 77                                                   eval_libero.py:254
+                 INFO     | >> # successes: 76 (98.7%)                                                           eval_libero.py:255
+
+ 54%|█████▍    | 27/50 [07:48<06:39, 17.35s/it][A                 INFO     | >>                                                                                   eval_libero.py:130
+                          Task: put the bowl on the stove                                                                          
+06/08 [15:49:58] INFO     | >> Starting episode 28...                                                            eval_libero.py:145
+ 54%|█████▍    | 27/50 [08:14<07:01, 18.32s/it]
+ 10%|█         | 1/10 [26:27<3:58:03, 1587.02s/it]
+Traceback (most recent call last):
+  File "/data/VLA-JEPA/VLA-JEPA-main/./examples/LIBERO/eval_libero.py", line 323, in <module>
+    tyro.cli(eval_libero)
+  File "/opt/miniconda/envs/VLA_JEPA/lib/python3.10/site-packages/tyro/_cli.py", line 282, in cli
+    out = run_with_args_from_cli()
+  File "/data/VLA-JEPA/VLA-JEPA-main/./examples/LIBERO/eval_libero.py", line 227, in eval_libero
+    obs, reward, done, info = env.step(delta_action.tolist())
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/libero/libero/envs/env_wrapper.py", line 88, in step
+    return self.env.step(action)
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/libero/libero/envs/bddl_base_domain.py", line 808, in step
+    obs, reward, done, info = super().step(action)
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/environments/base.py", line 392, in step
+    self._update_observables()
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/environments/base.py", line 321, in _update_observables
+    observable.update(timestep=self.model_timestep, obs_cache=self._obs_cache, force=force)
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/utils/observables.py", line 234, in update
+    obs = np.array(self._filter(self._corrupter(self._sensor(obs_cache))))
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/environments/robot_env.py", line 404, in camera_rgb
+    img = self.sim.render(
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/utils/binding_utils.py", line 1128, in render
+    self._render_context_offscreen.render(
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/utils/binding_utils.py", line 158, in render
+    mujoco.mjr_render(viewport=viewport, scn=self.scn, con=self.con)
+KeyboardInterrupt
+Exception ignored in: <function MjRenderContext.__del__ at 0x7fb760365ab0>
+Traceback (most recent call last):
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/utils/binding_utils.py", line 199, in __del__
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/renderers/context/egl_context.py", line 150, in free
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/OpenGL/error.py", line 230, in glCheckError
+OpenGL.raw.EGL._errors.EGLError: <exception str() failed>
+Exception ignored in: <function EGLGLContext.__del__ at 0x7fb760365900>
+Traceback (most recent call last):
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/renderers/context/egl_context.py", line 155, in __del__
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/robosuite/renderers/context/egl_context.py", line 150, in free
+  File "/opt/miniconda/envs/evo-rl/lib/python3.10/site-packages/OpenGL/error.py", line 230, in glCheckError
+OpenGL.raw.EGL._errors.EGLError: <exception str() failed>

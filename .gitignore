@@ -1,0 +1,23 @@
+# Python cache/build artifacts
+__pycache__/
+*.py[cod]
+*.pyo
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+
+# Local environment files
+.env
+.venv/
+venv/
+
+# Large training checkpoint weights
+checkpoints/**/*.pt
+checkpoints/**/*.pth
+checkpoints/**/*.bin
+checkpoints/**/*.safetensors
+checkpoints/**/*.ckpt
+
+# OS/editor noise
+.DS_Store
+*~
